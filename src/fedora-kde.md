@@ -90,3 +90,11 @@ leftmeta+leftshift+f23 = rightcontrol
 ```
 
 执行 `sudo systemctl enable --now keyd` 设置为开机自启。
+
+## 系统代理
+
+dnf 默认不会走代理，如果某些软件包（比如 gh）需要走代理，可以使用下面的命令：
+
+```
+sudo dnf --setopt=proxy=http://127.0.0.1:7890 install gh
+```
